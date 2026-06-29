@@ -1,0 +1,75 @@
+.contact {
+  padding: 100px 48px 80px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: end;
+}
+
+.contact-headline {
+  font-family: var(--serif);
+  font-size: clamp(48px, 7vw, 96px);
+  font-weight: 900;
+  line-height: 0.92;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  margin-top: 16px;
+}
+.contact-headline em {
+  font-style: italic;
+  color: var(--copper);
+}
+
+.contact-body {
+  font-size: 16px;
+  color: var(--ink-60);
+  margin-top: 28px;
+  line-height: 1.7;
+  font-weight: 300;
+  max-width: 420px;
+}
+
+/* ── CONTACT LINKS — add/remove <li> items freely ── */
+.contact-links {
+  list-style: none;
+  border-top: 1px solid var(--ink-20);
+}
+.contact-links li {
+  border-bottom: 1px solid var(--ink-20);
+}
+.contact-links a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px 0;
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  transition: color 0.2s;
+}
+.contact-links a:hover { color: var(--copper); }
+
+.link-arrow {
+  font-size: 18px;
+  transition: transform 0.25s;
+}
+.contact-links a:hover .link-arrow { transform: translate(4px, -4px); }
+
+/* ── FOOTER ── */
+footer {
+  padding: 32px 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--ink-20);
+  font-size: 11px;
+  color: var(--ink-60);
+  letter-spacing: 0.06em;
+}
+
+@media (max-width: 900px) {
+  .contact { grid-template-columns: 1fr; gap: 48px; padding-left: 24px; padding-right: 24px; }
+  footer { padding-left: 24px; padding-right: 24px; }
+}

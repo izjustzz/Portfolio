@@ -1,0 +1,77 @@
+.about {
+  padding: 80px 48px 100px;
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.about-headline {
+  font-family: var(--serif);
+  font-size: clamp(32px, 4vw, 52px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+/* ── ADD YOUR PHOTO: background-image: url('your-photo.jpg') ── */
+.about-image {
+  background-image: url('../Photos/zz_outside.jpg');
+  width: 100%;
+  aspect-ratio: 3/4;
+  background-color: #9B9B90;
+  background-size: cover;
+  background-position: center top;
+  filter: saturate(0.75);
+  margin-top: 40px;
+}
+
+.about-body {
+  font-size: 17px;
+  line-height: 1.75;
+  color: var(--ink);
+  margin-bottom: 28px;
+  font-weight: 300;
+}
+.about-body strong { font-weight: 500; }
+
+.about-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 36px;
+}
+
+.tag {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 500;
+  padding: 6px 14px;
+  border: 1px solid var(--ink-20);
+  color: var(--ink-60);
+}
+
+.about-links {
+  margin-top: 40px;
+  display: flex;
+  gap: 28px;
+}
+.about-links a {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--ink);
+  padding-bottom: 2px;
+  transition: color 0.2s, border-color 0.2s;
+}
+.about-links a:hover { color: var(--copper); border-color: var(--copper); }
+
+@media (max-width: 900px) {
+  .about { grid-template-columns: 1fr; gap: 40px; padding-left: 24px; padding-right: 24px; }
+  .about-image { display: none; }
+}

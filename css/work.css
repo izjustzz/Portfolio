@@ -1,0 +1,78 @@
+.work {
+  padding: 0 48px 100px;
+}
+
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+  margin-top: 48px;
+}
+
+.work-card {
+  background: rgba(17,16,16,0.03);
+  padding: 40px 32px;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+/* Copper reveal line on hover */
+.work-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: var(--copper);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s cubic-bezier(0.4,0,0.2,1);
+}
+.work-card:hover { background: rgba(17,16,16,0.055); }
+.work-card:hover::before { transform: scaleX(1); }
+
+.card-type {
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--copper);
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.card-title {
+  font-family: var(--serif);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--ink);
+  margin-bottom: 14px;
+}
+
+.card-org {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-60);
+  margin-bottom: 16px;
+}
+
+.card-desc {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--ink-60);
+  font-weight: 300;
+}
+
+.card-date {
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: var(--ink-60);
+  margin-top: 28px;
+  font-weight: 400;
+}
+
+@media (max-width: 900px) {
+  .work { padding-left: 24px; padding-right: 24px; }
+  .work-grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,96 @@
+.hero {
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: 1fr auto 1fr;
+  padding: 120px 48px 60px;
+  position: relative;
+}
+
+.hero-top {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.hero-name-top,
+.hero-name-bottom {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(72px, 11vw, 148px);
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.hero-descriptor {
+  max-width: 200px;
+  text-align: right;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--ink-60);
+  line-height: 1.7;
+  letter-spacing: 0.01em;
+  padding-bottom: 8px;
+}
+
+/* ── IMAGE STRIP — the structural signature element ── */
+.hero-image-strip {
+  width: calc(100% + 96px);
+  margin-left: -48px;
+  height: clamp(180px, 26vw, 320px);
+  display: flex;
+  gap: 3px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.strip-img {
+  flex: 1;
+  background-size: cover;
+  background-position: center;
+  filter: saturate(0.85);
+  transition: flex 0.6s cubic-bezier(0.4,0,0.2,1), filter 0.3s;
+}
+.strip-img:hover {
+  flex: 2.2;
+  filter: saturate(1.1);
+}
+
+/* ── ADD YOUR OWN PHOTOS: background-image: url('your-photo.jpg') ── */
+.strip-img-1 { background-image: url('../Photos/Lead Pictures/IMG_1429.jpg'); }
+.strip-img-2 { background-image: url('../Photos/Lead Pictures/IMG_1677 copy.jpg'); }
+.strip-img-3 { background-image: url('../Photos/Lead Pictures/IMG_1820 copy.jpg'); }
+.strip-img-4 { background-image: url('../Photos/Lead Pictures/IMG_2389-Edit copy.jpg'); background-position: top 20%; }
+.strip-img-5 { background-image: url('../Photos/Lead Pictures/IMG_9229 copy.jpg'); background-position: bottom;}
+
+.hero-bottom {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.hero-scroll-label {
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-60);
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  padding-top: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.hero-scroll-label::after {
+  content: '';
+  display: block;
+  width: 1px;
+  height: 48px;
+  background: var(--ink-60);
+  margin-top: 8px;
+}
+
+@media (max-width: 900px) {
+  .hero { padding: 100px 24px 48px; }
+  .hero-image-strip { width: calc(100% + 48px); margin-left: -24px; }
+}
