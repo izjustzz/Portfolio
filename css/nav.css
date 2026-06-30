@@ -9,6 +9,34 @@ nav {
   mix-blend-mode: multiply;
 }
 
+[data-theme="dark"] nav {
+  mix-blend-mode: normal;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.dark-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  color: var(--ink);
+  opacity: 0.65;
+  transition: opacity 0.2s;
+  display: flex;
+  align-items: center;
+  line-height: 1;
+}
+.dark-toggle:hover { opacity: 1; }
+
+.dark-toggle .icon-sun { display: none; }
+[data-theme="dark"] .dark-toggle .icon-moon { display: none; }
+[data-theme="dark"] .dark-toggle .icon-sun { display: block; }
+
 .nav-logo {
   font-family: var(--sans);
   font-weight: 600;

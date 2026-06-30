@@ -24,6 +24,13 @@ body {
   --sans: 'Inter', system-ui, sans-serif;
 }
 
+[data-theme="dark"] {
+  --cream: #111010;
+  --ink: #F0EEE8;
+  --ink-60: rgba(240,238,232,0.6);
+  --ink-20: rgba(240,238,232,0.12);
+}
+
 /* ── SHARED UTILITIES ── */
 .rule-label {
   display: flex;

@@ -61,7 +61,7 @@
 .strip-img-2 { background-image: url('../Photos/Lead Pictures/IMG_1677 copy.webp'); }
 .strip-img-3 { background-image: url('../Photos/Lead Pictures/IMG_1820 copy.webp'); }
 .strip-img-4 { background-image: url('../Photos/Lead Pictures/IMG_2389-Edit copy.webp'); background-position: top 20%; }
-.strip-img-5 { background-image: url('../Photos/Lead Pictures/IMG_9229 copy 2.jpg'); background-position: bottom;}
+.strip-img-5 { background-image: url('../Photos/Lead Pictures/IMG_9229 copy 2.jpg'); background-position: center 55%; }
 
 .hero-bottom {
   display: flex;

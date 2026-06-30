@@ -69,6 +69,16 @@ footer {
   letter-spacing: 0.06em;
 }
 
+.do-not-click {
+  font-size: 11px;
+  font-style: italic;
+  color: var(--ink-40);
+  text-decoration: none;
+  letter-spacing: 0.03em;
+  transition: color 0.2s;
+}
+.do-not-click:hover { color: var(--ink-80); }
+
 @media (max-width: 900px) {
   .contact { grid-template-columns: 1fr; gap: 48px; padding-left: 24px; padding-right: 24px; }
   footer { padding-left: 24px; padding-right: 24px; }
