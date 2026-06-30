@@ -57,11 +57,11 @@
 }
 
 /* ── ADD YOUR OWN PHOTOS: background-image: url('your-photo.jpg') ── */
-.strip-img-1 { background-image: url('../Photos/Lead Pictures/IMG_1429.jpg'); }
-.strip-img-2 { background-image: url('../Photos/Lead Pictures/IMG_1677 copy.jpg'); }
-.strip-img-3 { background-image: url('../Photos/Lead Pictures/IMG_1820 copy.jpg'); }
-.strip-img-4 { background-image: url('../Photos/Lead Pictures/IMG_2389-Edit copy.jpg'); background-position: top 20%; }
-.strip-img-5 { background-image: url('../Photos/Lead Pictures/IMG_9229 copy.jpg'); background-position: bottom;}
+.strip-img-1 { background-image: url('../Photos/Lead Pictures/IMG_1429.webp'); }
+.strip-img-2 { background-image: url('../Photos/Lead Pictures/IMG_1677 copy.webp'); }
+.strip-img-3 { background-image: url('../Photos/Lead Pictures/IMG_1820 copy.webp'); }
+.strip-img-4 { background-image: url('../Photos/Lead Pictures/IMG_2389-Edit copy.webp'); background-position: top 20%; }
+.strip-img-5 { background-image: url('../Photos/Lead Pictures/IMG_9229 copy 2.jpg'); background-position: bottom;}
 
 .hero-bottom {
   display: flex;
