@@ -17,7 +17,7 @@
 
 /* ── ADD YOUR PHOTO: background-image: url('your-photo.jpg') ── */
 .about-image {
-  background-image: url('../Photos/zz_outside.jpg');
+  background-image: url('../Photos/zz_outside.webp');
   width: 100%;
   aspect-ratio: 3/4;
   background-color: #9B9B90;
